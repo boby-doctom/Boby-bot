@@ -1,0 +1,20 @@
+{
+  "users": {
+    "50942556216": {
+      "sudoList": [
+        "50942556216@s.whatsapp.net",
+        "50942556216@s.whatsapp.net"
+      ],
+      "tagAudioPath": "database/DigiX.mp3",
+      "antilink": true,
+      "response": true,
+      "autoreact": false,
+      "prefix": ".",
+      "reaction": "⚡",
+      "welcome": true,
+      "record": true,
+      "type": true,
+      "publicMode": false
+    }
+  }
+}
